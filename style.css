@@ -74,7 +74,7 @@ p {
 }
 
 a {
-     color: rgb(108, 108, 187);
+     color: white;
      text-decoration: none;
      
 }
@@ -143,3 +143,65 @@ a {
     color: #ffff;
     
 }
+ 
+.menu-superior {
+    display: flex;
+    margin-top: 10px; 
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px ;
+    background-color: rgb(8, 2, 34);
+}
+
+.container-menu ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.container-menu a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-menu i {
+    margin-bottom:1px;
+}
+
+.tamanho {
+    height: 30px;
+    width: 260px;
+    padding-left: 35px; /* Espaço para o texto não ficar em cima do ícone */
+    background-color: rgba(255, 255, 255, 0.2); /* Branco com 20% de opacidade */
+    border: none; /* Remove a borda padrão */
+    border-radius: 4px; /* Arredonda levemente os cantos */
+    color: white; /* Texto branco para contrastar com o fundo escuro */
+}
+
+.area-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.box-pesquisa {
+    position: relative; /* Define o limite para o posicionamento absoluto do ícone */
+}
+
+.box-pesquisa .bi-search {
+    position: absolute; /* Tira o ícone do fluxo para ficar "flutuando" em cima do input */
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%); /* Centraliza o ícone verticalmente */
+    color: gray;
+}
+
+.bi-linkedin {
+    color: rgb(255, 255, 255);
+    font-size: 35px;
+}
+
+
