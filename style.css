@@ -5,6 +5,7 @@
 body {
     margin: 0;
     overflow: hidden;
+    font-family: var(--fonte-padrao);
 }
 
 
@@ -33,10 +34,10 @@ body {
     
 .avatar {
     position: absolute;
-    top: -16%;
+    top: -25%;
     left: 75px;
-    width: 160px;
-    height: 150px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
     border: 4px solid #000;
     background: #020617;
@@ -75,6 +76,7 @@ p {
 a {
      color: rgb(108, 108, 187);
      text-decoration: none;
+     
 }
 
 
@@ -98,7 +100,7 @@ a {
 }
 
 .container {
-   position: relative
+   position: relative;
 }
  
  
@@ -127,10 +129,17 @@ a {
    font-size: 20px;
 }
  
-
-
-
-  
+.botao1:hover {
+    background-color: #6047f1;
+    color: var(--cor-primaria);
+    color: #ffff;
     
     
     
+}
+.botao2:hover {
+    background-color: #6047f1;
+    color: var(--cor-primaria);
+    color: #ffff;
+    
+}
